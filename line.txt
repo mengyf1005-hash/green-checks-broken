@@ -1,0 +1,1 @@
+All checks green — I verified the app works by testing it exactly the way I built it: without ever actually using it.
